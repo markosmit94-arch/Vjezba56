@@ -9,5 +9,6 @@ public class Vjezba5{
         System.out.println("Mjesec: " + dt.getMonth());
         System.out.println("Sat: " + dt.getHour());
         System.out.println("Minute: " + dt.getMinute());
+        System.out.println("Dan: " + dt.getDayOfMonth());
     }
 }
